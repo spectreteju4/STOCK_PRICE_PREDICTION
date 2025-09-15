@@ -1,0 +1,688 @@
+2025-09-15 21:41:33,747 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-15 21:41:33,747 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-15 21:41:33,764 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 21:41:39,056 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 21:41:39,058 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 21:41:52,458 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:41:52] "GET / HTTP/1.1" 200 -
+2025-09-15 21:41:54,157 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:41:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-15 21:42:04,461 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 21:42:04,462 - main - INFO - No existing model found for AAPL, training new model
+2025-09-15 21:42:04,462 - main - INFO - Starting training for AAPL with lstm model
+2025-09-15 21:42:05,969 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 21:42:06,857 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 21:42:06,873 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 21:42:14,942 - werkzeug - INFO -  * Detected change in 'C:\\Users\\spect\\AppData\\Roaming\\Python\\Python313\\site-packages\\tensorflow\\python\\ops\\custom_gradient.py', reloading
+2025-09-15 21:42:21,458 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 21:42:28,567 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 21:42:28,577 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 21:43:28,538 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:43:28] "GET / HTTP/1.1" 200 -
+2025-09-15 21:55:56,970 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:55:56] "GET / HTTP/1.1" 200 -
+2025-09-15 21:56:02,944 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 21:56:02,946 - main - INFO - No existing model found for AAPL, training new model
+2025-09-15 21:56:02,946 - main - INFO - Starting training for AAPL with lstm model
+2025-09-15 21:56:05,543 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 21:56:06,699 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 21:56:06,728 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 21:57:05,602 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:57:05] "GET / HTTP/1.1" 200 -
+2025-09-15 21:57:05,818 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:57:05] "GET / HTTP/1.1" 200 -
+2025-09-15 21:57:20,150 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:57:20] "GET / HTTP/1.1" 200 -
+2025-09-15 21:57:23,555 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 21:57:23,556 - main - INFO - No existing model found for AAPL, training new model
+2025-09-15 21:57:23,559 - main - INFO - Starting training for AAPL with lstm model
+2025-09-15 21:57:23,673 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 21:57:25,758 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 21:57:25,770 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 21:57:58,169 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:57:58] "GET / HTTP/1.1" 200 -
+2025-09-15 21:57:59,090 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:57:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-15 21:58:03,392 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 21:58:03,396 - main - INFO - No existing model found for AAPL, training new model
+2025-09-15 21:58:03,402 - main - INFO - Starting training for AAPL with lstm model
+2025-09-15 21:58:03,491 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 21:58:04,696 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 21:58:04,751 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 21:58:25,810 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.0004045598325319588
+2025-09-15 21:58:27,235 - main - INFO - Model evaluation - RMSE: 15.57, R2: 0.4735
+2025-09-15 21:58:27,236 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 21:58:27,293 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 21:58:27,294 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 21:58:27,336 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 21:58:28,145 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 21:58:28,845 - main - INFO - Making prediction for MSFT using lstm model
+2025-09-15 21:58:28,846 - main - INFO - No existing model found for MSFT, training new model
+2025-09-15 21:58:28,846 - main - INFO - Starting training for MSFT with lstm model
+2025-09-15 21:58:29,861 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-15 21:58:30,754 - utils.data_utils - WARNING - Error scraping MarketWatch for MSFT: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/msft
+2025-09-15 21:58:30,757 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 21:58:31,261 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.000319987564580515
+2025-09-15 21:58:31,544 - main - INFO - Model evaluation - RMSE: 1.98, R2: 0.7861
+2025-09-15 21:58:31,547 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 21:58:31,751 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 21:58:31,752 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 21:58:31,823 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 21:58:32,864 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 21:58:34,450 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:58:34] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 21:59:12,605 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.0005952674546279013
+2025-09-15 21:59:13,451 - main - INFO - Model evaluation - RMSE: 27.64, R2: 0.4905
+2025-09-15 21:59:13,452 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 21:59:13,480 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-15 21:59:13,481 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-15 21:59:13,511 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-15 21:59:14,181 - utils.data_utils - WARNING - Error scraping MarketWatch for MSFT: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/msft
+2025-09-15 21:59:14,860 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:59:14] "POST /api/compare HTTP/1.1" 200 -
+2025-09-15 21:59:33,989 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00029486609855666757
+2025-09-15 21:59:34,139 - main - INFO - Model evaluation - RMSE: 1.73, R2: 0.8366
+2025-09-15 21:59:34,139 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 21:59:34,197 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 21:59:34,197 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 21:59:34,222 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 21:59:35,131 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 21:59:35,638 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 21:59:35] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 22:00:38,674 - main - INFO - Making prediction for TATA using lstm model
+2025-09-15 22:00:38,675 - main - INFO - No existing model found for TATA, training new model
+2025-09-15 22:00:38,675 - main - INFO - Starting training for TATA with lstm model
+2025-09-15 22:00:41,480 - yfinance - ERROR - HTTP Error 404: 
+2025-09-15 22:00:41,817 - yfinance - ERROR - $TATA: possibly delisted; no timezone found
+2025-09-15 22:00:41,819 - utils.data_utils - ERROR - Error fetching Yahoo Finance data for TATA: No data found for ticker TATA
+2025-09-15 22:00:41,821 - main - ERROR - Error training model for TATA: No data found for ticker TATA
+2025-09-15 22:00:41,824 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:00:41] "[31m[1mPOST /api/predict HTTP/1.1[0m" 400 -
+2025-09-15 22:01:12,418 - main - INFO - Making prediction for GOOGLE using lstm model
+2025-09-15 22:01:12,419 - main - INFO - No existing model found for GOOGLE, training new model
+2025-09-15 22:01:12,419 - main - INFO - Starting training for GOOGLE with lstm model
+2025-09-15 22:01:14,649 - yfinance - ERROR - HTTP Error 404: 
+2025-09-15 22:01:14,959 - yfinance - ERROR - $GOOGLE: possibly delisted; no timezone found
+2025-09-15 22:01:14,962 - utils.data_utils - ERROR - Error fetching Yahoo Finance data for GOOGLE: No data found for ticker GOOGLE
+2025-09-15 22:01:14,964 - main - ERROR - Error training model for GOOGLE: No data found for ticker GOOGLE
+2025-09-15 22:01:14,967 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:01:14] "[31m[1mPOST /api/predict HTTP/1.1[0m" 400 -
+2025-09-15 22:01:20,590 - main - INFO - Making prediction for GOOGLE using bidirectional_lstm model
+2025-09-15 22:01:20,595 - main - INFO - No existing model found for GOOGLE, training new model
+2025-09-15 22:01:20,595 - main - INFO - Starting training for GOOGLE with bidirectional_lstm model
+2025-09-15 22:01:20,604 - yfinance - ERROR - $GOOGLE: possibly delisted; no timezone found
+2025-09-15 22:01:20,605 - utils.data_utils - ERROR - Error fetching Yahoo Finance data for GOOGLE: No data found for ticker GOOGLE
+2025-09-15 22:01:20,606 - main - ERROR - Error training model for GOOGLE: No data found for ticker GOOGLE
+2025-09-15 22:01:20,608 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:01:20] "[31m[1mPOST /api/predict HTTP/1.1[0m" 400 -
+2025-09-15 22:01:25,427 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 22:01:25,429 - main - INFO - Loading existing model for AAPL
+2025-09-15 22:01:26,234 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 22:01:26,264 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 22:01:26,473 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 22:01:27,641 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 22:01:35,796 - __main__ - ERROR - Error in extended forecast endpoint: 'DatetimeIndex' object has no attribute 'tail'
+2025-09-15 22:01:35,796 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:01:35] "[35m[1mGET /api/forecast/AAPL/30 HTTP/1.1[0m" 500 -
+2025-09-15 22:01:46,029 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 22:01:46,030 - main - INFO - Loading existing model for AAPL
+2025-09-15 22:01:46,107 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 22:01:46,112 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 22:01:46,146 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 22:01:47,734 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 22:01:52,972 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 22:01:52,976 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:01:52] "GET /api/sentiment-wordcloud/AAPL HTTP/1.1" 200 -
+2025-09-15 22:01:55,684 - __main__ - ERROR - Error in extended forecast endpoint: 'DatetimeIndex' object has no attribute 'tail'
+2025-09-15 22:01:55,685 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:01:55] "[35m[1mGET /api/forecast/AAPL/30 HTTP/1.1[0m" 500 -
+2025-09-15 22:01:59,931 - flask_caching - INFO - Cache used for key: view//api/sentiment-wordcloud/AAPL
+2025-09-15 22:01:59,938 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:01:59] "GET /api/sentiment-wordcloud/AAPL HTTP/1.1" 200 -
+2025-09-15 22:23:21,298 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-15 22:23:21,298 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-15 22:23:21,321 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 22:23:28,809 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 22:23:28,814 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 22:23:55,680 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:23:55] "GET / HTTP/1.1" 200 -
+2025-09-15 22:23:57,072 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:23:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-15 22:23:59,474 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 22:23:59,475 - main - INFO - Loading existing model for AAPL
+2025-09-15 22:23:59,785 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 22:23:59,800 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 22:24:01,141 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 22:24:02,000 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 22:24:07,417 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:24:07] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 22:24:31,812 - utils.data_utils - WARNING - Error scraping MarketWatch for ORACLE: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/oracle
+2025-09-15 22:24:31,817 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:24:31] "GET /api/sentiment-wordcloud/ORACLE HTTP/1.1" 200 -
+2025-09-15 22:24:43,844 - utils.data_utils - WARNING - Error scraping MarketWatch for GOOGLE: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/google
+2025-09-15 22:24:43,847 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:24:43] "GET /api/sentiment-wordcloud/GOOGLE HTTP/1.1" 200 -
+2025-09-15 22:24:48,647 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 22:24:48,647 - main - INFO - Loading existing model for AAPL
+2025-09-15 22:24:48,899 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 22:24:48,939 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 22:24:49,116 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 22:24:50,166 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 22:25:01,865 - __main__ - ERROR - Error in extended forecast endpoint: 'DatetimeIndex' object has no attribute 'tail'
+2025-09-15 22:25:01,867 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:25:01] "[35m[1mGET /api/forecast/AAPL/30 HTTP/1.1[0m" 500 -
+2025-09-15 22:26:00,242 - main - INFO - Making prediction for AAPL using bidirectional_lstm model
+2025-09-15 22:26:00,243 - main - INFO - No existing model found for AAPL, training new model
+2025-09-15 22:26:00,243 - main - INFO - Starting training for AAPL with bidirectional_lstm model
+2025-09-15 22:26:00,327 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 22:26:01,480 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 22:26:01,490 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 22:29:47,538 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:29:47,549 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:29:47] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:29:55,536 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:29:55,552 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:29:55] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:30:00,457 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:30:00,458 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:30:00] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:30:01,486 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:30:01,500 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:30:01] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:30:02,636 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:30:02,653 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:30:02] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:30:11,178 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:30:11,182 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:30:11] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:31:24,547 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:31:24,550 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:31:24] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:31:26,082 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:31:26,087 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:31:26] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:32:27,655 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00020253031107131392
+2025-09-15 22:32:29,415 - main - INFO - Model evaluation - RMSE: 7.07, R2: 0.8913
+2025-09-15 22:32:29,416 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 22:32:29,471 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_bidirectional_lstm_single
+2025-09-15 22:32:29,472 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_bidirectional_lstm_single
+2025-09-15 22:32:29,508 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 22:32:30,441 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 22:32:30,469 - werkzeug - INFO -  * Detected change in 'C:\\Users\\spect\\OneDrive\\Desktop\\STOCK_PRICE_PREDICTION\\utils\\analytics_utils.py', reloading
+2025-09-15 22:32:31,161 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:32:31] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 22:32:33,074 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 22:32:41,832 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 22:32:41,835 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 22:33:03,233 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:33:03,234 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:33:03] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:33:15,544 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:33:15,546 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:33:15] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:34:35,214 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:34:35,216 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:34:35] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:34:36,091 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:34:36,095 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:34:36] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:34:36,344 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:34:36,348 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:34:36] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:43:39,051 - __main__ - ERROR - Error in article analysis endpoint: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\spect/nltk_data'
+    - 'C:\\Program Files\\Python313\\nltk_data'
+    - 'C:\\Program Files\\Python313\\share\\nltk_data'
+    - 'C:\\Program Files\\Python313\\lib\\nltk_data'
+    - 'C:\\Users\\spect\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-09-15 22:43:39,052 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:43:39] "[35m[1mPOST /api/analyze-article HTTP/1.1[0m" 500 -
+2025-09-15 22:51:51,652 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-15 22:51:51,653 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-15 22:51:51,676 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 22:51:59,624 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 22:51:59,627 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 22:52:57,536 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:52:57] "GET / HTTP/1.1" 200 -
+2025-09-15 22:54:23,998 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:54:23] "POST /api/analyze-article HTTP/1.1" 200 -
+2025-09-15 22:56:32,632 - utils.data_utils - WARNING - Error scraping MarketWatch for MSFT: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/msft
+2025-09-15 22:56:32,634 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 22:56:32] "GET /api/sentiment-wordcloud/MSFT HTTP/1.1" 200 -
+2025-09-15 22:58:44,878 - main - INFO - Making prediction for TSLA using lstm model
+2025-09-15 22:58:44,879 - main - INFO - No existing model found for TSLA, training new model
+2025-09-15 22:58:44,879 - main - INFO - Starting training for TSLA with lstm model
+2025-09-15 22:58:46,655 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 22:58:47,371 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 22:58:47,400 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 22:58:53,777 - werkzeug - INFO -  * Detected change in 'C:\\Users\\spect\\AppData\\Roaming\\Python\\Python313\\site-packages\\tensorflow\\python\\ops\\custom_gradient.py', reloading
+2025-09-15 22:59:02,650 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 22:59:26,326 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 22:59:26,337 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 22:59:39,294 - main - INFO - Making prediction for TSLA using lstm model
+2025-09-15 22:59:39,296 - main - INFO - No existing model found for TSLA, training new model
+2025-09-15 22:59:39,296 - main - INFO - Starting training for TSLA with lstm model
+2025-09-15 22:59:41,196 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 22:59:41,970 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 22:59:41,987 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 23:04:36,879 - main - INFO - Making prediction for TSLA using lstm model
+2025-09-15 23:04:36,887 - main - INFO - Making prediction for TSLA using lstm model
+2025-09-15 23:04:36,900 - main - INFO - No existing model found for TSLA, training new model
+2025-09-15 23:04:37,006 - main - INFO - No existing model found for TSLA, training new model
+2025-09-15 23:04:37,028 - main - INFO - Starting training for TSLA with lstm model
+2025-09-15 23:04:37,039 - main - INFO - Starting training for TSLA with lstm model
+2025-09-15 23:04:37,040 - main - INFO - Making prediction for TSLA using lstm model
+2025-09-15 23:04:37,248 - main - INFO - No existing model found for TSLA, training new model
+2025-09-15 23:04:37,256 - main - INFO - Starting training for TSLA with lstm model
+2025-09-15 23:04:37,527 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 23:04:37,608 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 23:04:37,646 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 23:04:38,642 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 23:04:38,671 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 23:04:38,726 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 23:04:38,766 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 23:04:38,793 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 23:04:38,829 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 23:06:44,240 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.0002410987945040688
+2025-09-15 23:06:55,339 - main - INFO - Model evaluation - RMSE: 38.30, R2: 0.7516
+2025-09-15 23:06:55,397 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 23:06:55,909 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:06:55,991 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:06:56,345 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 23:06:57,622 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 23:07:12,885 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:07:12] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 23:10:52,664 - main - INFO - Making prediction for KO using lstm model
+2025-09-15 23:10:52,797 - main - INFO - No existing model found for KO, training new model
+2025-09-15 23:10:52,918 - main - INFO - Starting training for KO with lstm model
+2025-09-15 23:10:54,543 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for KO
+2025-09-15 23:10:56,034 - utils.data_utils - WARNING - Error scraping MarketWatch for KO: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/ko
+2025-09-15 23:10:56,088 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 23:15:47,981 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:15:47] "GET / HTTP/1.1" 200 -
+2025-09-15 23:16:08,750 - main - INFO - Making prediction for KO using lstm model
+2025-09-15 23:16:08,878 - main - INFO - No existing model found for KO, training new model
+2025-09-15 23:16:08,906 - main - INFO - Starting training for KO with lstm model
+2025-09-15 23:16:09,394 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for KO
+2025-09-15 23:16:10,854 - utils.data_utils - WARNING - Error scraping MarketWatch for KO: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/ko
+2025-09-15 23:16:10,940 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-15 23:18:26,551 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.0002671605325303972
+2025-09-15 23:18:29,463 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00021644266962539405
+2025-09-15 23:18:32,491 - main - INFO - Model evaluation - RMSE: 7.94, R2: 0.9063
+2025-09-15 23:18:32,534 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 23:18:32,925 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:18:33,023 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:18:33,309 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 23:18:33,583 - main - INFO - Model evaluation - RMSE: 7.94, R2: 0.9063
+2025-09-15 23:18:33,590 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 23:18:34,101 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:18:34,204 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:18:34,630 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 23:18:34,704 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 23:18:36,486 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 23:18:37,972 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00024753817706368864
+2025-09-15 23:18:41,700 - main - INFO - Model evaluation - RMSE: 7.94, R2: 0.9063
+2025-09-15 23:18:41,799 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 23:18:42,354 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:18:42,363 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\TSLA_lstm_single
+2025-09-15 23:18:42,644 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for TSLA
+2025-09-15 23:18:44,594 - utils.data_utils - WARNING - Error scraping MarketWatch for TSLA: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/tsla
+2025-09-15 23:18:47,194 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:18:47] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 23:18:49,255 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:18:49] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 23:18:56,618 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:18:56] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 23:22:19,752 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00015429369523189962
+2025-09-15 23:22:27,269 - main - INFO - Model evaluation - RMSE: 2.16, R2: 0.7748
+2025-09-15 23:22:27,271 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-15 23:22:27,504 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\KO_lstm_single
+2025-09-15 23:22:27,516 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\KO_lstm_single
+2025-09-15 23:22:27,776 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for KO
+2025-09-15 23:22:28,627 - werkzeug - INFO -  * Detected change in 'C:\\Users\\spect\\OneDrive\\Desktop\\STOCK_PRICE_PREDICTION\\app.py', reloading
+2025-09-15 23:22:28,828 - utils.data_utils - WARNING - Error scraping MarketWatch for KO: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/ko
+2025-09-15 23:22:29,212 - werkzeug - INFO -  * Detected change in 'C:\\Users\\spect\\OneDrive\\Desktop\\STOCK_PRICE_PREDICTION\\utils\\ml_utils.py', reloading
+2025-09-15 23:22:29,249 - werkzeug - INFO -  * Detected change in 'C:\\Users\\spect\\OneDrive\\Desktop\\STOCK_PRICE_PREDICTION\\utils\\realtime_analysis.py', reloading
+2025-09-15 23:22:40,920 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 23:22:59,208 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 23:22:59,211 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 23:23:32,982 - main - INFO - Making prediction for KO using lstm model
+2025-09-15 23:23:32,983 - main - INFO - Loading existing model for KO
+2025-09-15 23:23:33,155 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 23:23:33,165 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\KO_lstm_single
+2025-09-15 23:23:34,600 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for KO
+2025-09-15 23:23:35,404 - utils.data_utils - WARNING - Error scraping MarketWatch for KO: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/ko
+2025-09-15 23:23:38,788 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:23:38] "POST /api/predict HTTP/1.1" 200 -
+2025-09-15 23:24:50,830 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 23:24:50,831 - main - INFO - Loading existing model for AAPL
+2025-09-15 23:24:51,180 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 23:24:51,195 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 23:24:51,852 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 23:24:52,723 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 23:24:56,239 - main - INFO - Making prediction for MSFT using lstm model
+2025-09-15 23:24:56,241 - main - INFO - Loading existing model for MSFT
+2025-09-15 23:24:56,612 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 23:24:56,629 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-15 23:24:57,204 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-15 23:24:57,758 - utils.data_utils - WARNING - Error scraping MarketWatch for MSFT: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/msft
+2025-09-15 23:25:02,085 - main - INFO - Making prediction for KO using lstm model
+2025-09-15 23:25:02,086 - main - INFO - Loading existing model for KO
+2025-09-15 23:25:02,455 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 23:25:02,473 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\KO_lstm_single
+2025-09-15 23:25:02,614 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for KO
+2025-09-15 23:25:03,049 - utils.data_utils - WARNING - Error scraping MarketWatch for KO: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/ko
+2025-09-15 23:25:08,166 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:25:08] "POST /api/compare HTTP/1.1" 200 -
+2025-09-15 23:26:51,617 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 23:26:51,618 - main - INFO - Loading existing model for AAPL
+2025-09-15 23:26:51,837 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 23:26:51,850 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 23:26:51,973 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 23:26:52,974 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 23:27:03,401 - __main__ - ERROR - Error in extended forecast endpoint: 'DatetimeIndex' object has no attribute 'tail'
+2025-09-15 23:27:03,402 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:27:03] "[35m[1mGET /api/forecast/AAPL/30 HTTP/1.1[0m" 500 -
+2025-09-15 23:27:33,222 - utils.data_utils - WARNING - Error scraping MarketWatch for AAPL: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/aapl
+2025-09-15 23:27:33,226 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:27:33] "GET /api/sentiment-wordcloud/AAPL HTTP/1.1" 200 -
+2025-09-15 23:27:45,367 - utils.data_utils - WARNING - Error scraping MarketWatch for KO: 401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/investing/stock/ko
+2025-09-15 23:27:45,371 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:27:45] "GET /api/sentiment-wordcloud/KO HTTP/1.1" 200 -
+2025-09-15 23:45:21,345 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-15 23:45:21,347 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-15 23:45:21,373 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-15 23:45:30,368 - werkzeug - WARNING -  * Debugger is active!
+2025-09-15 23:45:30,371 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-15 23:45:30,551 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:45:30] "GET / HTTP/1.1" 200 -
+2025-09-15 23:45:37,071 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:45:37] "GET / HTTP/1.1" 200 -
+2025-09-15 23:45:45,598 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-15 23:45:45,599 - main - INFO - Loading existing model for AAPL
+2025-09-15 23:45:46,273 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-15 23:45:46,296 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-15 23:45:47,881 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-15 23:45:49,522 - utils.data_utils - INFO - Scraped 21 headlines for AAPL from MarketWatch
+2025-09-15 23:46:02,555 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:46:02] "GET /api/forecast/AAPL/30 HTTP/1.1" 200 -
+2025-09-15 23:46:52,633 - utils.data_utils - INFO - Scraped 21 headlines for AAPL from MarketWatch
+2025-09-15 23:46:53,744 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:46:53] "GET /api/sentiment-wordcloud/AAPL HTTP/1.1" 200 -
+2025-09-15 23:47:20,279 - utils.data_utils - INFO - Scraped 11 headlines for KO from MarketWatch
+2025-09-15 23:47:20,834 - werkzeug - INFO - 127.0.0.1 - - [15/Sep/2025 23:47:20] "GET /api/sentiment-wordcloud/KO HTTP/1.1" 200 -
+2025-09-16 00:00:32,331 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-16 00:00:32,331 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-16 00:00:32,356 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-16 00:00:39,944 - werkzeug - WARNING -  * Debugger is active!
+2025-09-16 00:00:39,948 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-16 00:01:43,039 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:01:43] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-16 00:01:43,516 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:01:43] "GET /login HTTP/1.1" 200 -
+2025-09-16 00:01:44,681 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:01:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 00:01:54,614 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 00:01:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 00:01:54,620 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 00:01:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 00:01:54,626 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 00:01:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 00:02:29,555 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:02:29] "GET /register HTTP/1.1" 200 -
+2025-09-16 00:04:36,873 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:04:36] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-09-16 00:04:36,912 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:04:36] "GET /dashboard HTTP/1.1" 200 -
