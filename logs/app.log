@@ -686,3 +686,400 @@
 2025-09-16 00:02:29,555 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:02:29] "GET /register HTTP/1.1" 200 -
 2025-09-16 00:04:36,873 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:04:36] "[32mPOST /register HTTP/1.1[0m" 302 -
 2025-09-16 00:04:36,912 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 00:04:36] "GET /dashboard HTTP/1.1" 200 -
+2025-09-16 01:04:17,474 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-16 01:04:17,475 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-16 01:04:17,503 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-16 01:04:24,449 - werkzeug - WARNING -  * Debugger is active!
+2025-09-16 01:04:24,451 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-16 01:05:07,513 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:05:07] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-16 01:05:07,535 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:05:07] "GET /login HTTP/1.1" 200 -
+2025-09-16 01:05:07,838 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:05:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 01:05:22,263 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:05:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-09-16 01:05:22,287 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:05:22] "GET /dashboard HTTP/1.1" 200 -
+2025-09-16 01:05:26,905 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-16 01:05:26,905 - main - INFO - Loading existing model for AAPL
+2025-09-16 01:05:27,335 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 01:05:27,347 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-16 01:05:28,787 - utils.data_utils - INFO - Successfully fetched 1936 rows of data for AAPL
+2025-09-16 01:05:29,907 - utils.data_utils - INFO - Scraped 21 headlines for AAPL from MarketWatch
+2025-09-16 01:05:31,924 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:05:31] "POST /api/predict HTTP/1.1" 200 -
+2025-09-16 01:05:42,061 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-16 01:05:42,062 - main - INFO - Loading existing model for AAPL
+2025-09-16 01:05:42,146 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 01:05:42,153 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-16 01:05:42,772 - utils.data_utils - INFO - Successfully fetched 1936 rows of data for AAPL
+2025-09-16 01:05:43,965 - utils.data_utils - INFO - Scraped 21 headlines for AAPL from MarketWatch
+2025-09-16 01:05:44,967 - main - INFO - Making prediction for MSFT using lstm model
+2025-09-16 01:05:44,967 - main - INFO - Loading existing model for MSFT
+2025-09-16 01:05:45,097 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 01:05:45,107 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-16 01:05:45,402 - utils.data_utils - INFO - Successfully fetched 1936 rows of data for MSFT
+2025-09-16 01:05:46,421 - utils.data_utils - INFO - Scraped 24 headlines for MSFT from MarketWatch
+2025-09-16 01:05:47,519 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:05:47] "POST /api/compare HTTP/1.1" 200 -
+2025-09-16 01:05:54,855 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-16 01:05:54,855 - main - INFO - Loading existing model for AAPL
+2025-09-16 01:05:54,945 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 01:05:54,953 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-16 01:05:55,506 - utils.data_utils - INFO - Successfully fetched 1936 rows of data for AAPL
+2025-09-16 01:05:56,251 - utils.data_utils - INFO - Scraped 21 headlines for AAPL from MarketWatch
+2025-09-16 01:06:01,396 - werkzeug - INFO - 10.227.89.217 - - [16/Sep/2025 01:06:01] "GET /api/forecast/AAPL/30 HTTP/1.1" 200 -
+2025-09-16 01:07:57,538 - werkzeug - INFO - 127.0.0.1 - - [16/Sep/2025 01:07:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-17 20:39:10,277 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 20:39:10,278 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 20:39:10,305 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 20:39:20,656 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 20:39:20,660 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 20:39:28,248 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:39:28] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 20:39:28,749 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:39:28] "GET /login HTTP/1.1" 200 -
+2025-09-17 20:39:30,922 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:39:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-17 20:39:57,559 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:39:57] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:40:19,678 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:40:19] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:40:28,955 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:40:28] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:40:42,762 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:40:42] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:41:02,710 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:41:02] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:41:20,977 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:41:20] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:41:31,748 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:41:31] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:41:39,978 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:41:39] "GET /register HTTP/1.1" 200 -
+2025-09-17 20:42:07,966 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:42:07] "GET /login HTTP/1.1" 200 -
+2025-09-17 20:42:20,201 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:42:20] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:42:33,931 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:42:33] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:42:55,920 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:42:55] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:43:21,495 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:43:21] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:52:28,657 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 20:52:28,658 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 20:52:28,682 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 20:52:36,013 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 20:52:36,016 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 20:52:39,991 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:52:39] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 20:52:40,764 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:52:40] "GET /login HTTP/1.1" 200 -
+2025-09-17 20:52:42,565 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:52:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-17 20:52:48,337 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:52:48] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 20:52:48,351 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:52:48] "GET /login HTTP/1.1" 200 -
+2025-09-17 20:53:01,014 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:53:01] "GET /forgot-password HTTP/1.1" 200 -
+2025-09-17 20:53:07,647 - __main__ - INFO - Password reset requested for user: shubham (shubham12@gmail.com)
+2025-09-17 20:53:07,655 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:53:07] "POST /forgot-password HTTP/1.1" 200 -
+2025-09-17 20:53:46,932 - __main__ - WARNING - Password reset attempted for non-existent email: smartarjun045@gmail.com
+2025-09-17 20:53:46,933 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:53:46] "POST /forgot-password HTTP/1.1" 200 -
+2025-09-17 20:53:54,316 - __main__ - WARNING - Password reset attempted for non-existent email: smartarjun045@gmail.com
+2025-09-17 20:53:54,319 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:53:54] "POST /forgot-password HTTP/1.1" 200 -
+2025-09-17 20:53:55,593 - __main__ - WARNING - Password reset attempted for non-existent email: smartarjun045@gmail.com
+2025-09-17 20:53:55,597 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:53:55] "POST /forgot-password HTTP/1.1" 200 -
+2025-09-17 20:54:23,687 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:54:23] "GET /login HTTP/1.1" 200 -
+2025-09-17 20:58:56,579 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 20:58:56,579 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 20:58:56,601 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 20:59:13,262 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 20:59:13,275 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 20:59:14,052 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:59:14] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 20:59:14,101 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:59:14] "GET /login HTTP/1.1" 200 -
+2025-09-17 20:59:14,133 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:59:14] "GET /login HTTP/1.1" 200 -
+2025-09-17 20:59:46,219 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:59:46] "POST /login HTTP/1.1" 200 -
+2025-09-17 20:59:53,902 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 20:59:53] "POST /login HTTP/1.1" 200 -
+2025-09-17 21:00:30,510 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:00:30] "POST /login HTTP/1.1" 200 -
+2025-09-17 21:00:37,588 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:00:37] "POST /login HTTP/1.1" 200 -
+2025-09-17 21:03:19,989 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 21:03:19,990 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 21:03:20,014 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 21:03:37,098 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 21:03:37,126 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 21:03:38,469 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:03:38] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 21:03:38,569 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:03:38] "GET /login HTTP/1.1" 200 -
+2025-09-17 21:03:49,877 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:03:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-09-17 21:03:49,944 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:03:49] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:04:12,500 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:04:12] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-09-17 21:04:12,515 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:04:12] "GET /login HTTP/1.1" 200 -
+2025-09-17 21:04:24,508 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:04:24] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-09-17 21:04:24,539 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:04:24] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:04:26,149 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:04:26] "GET /admin/users HTTP/1.1" 200 -
+2025-09-17 21:05:29,919 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 21:05:29,920 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 21:05:29,940 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 21:05:54,031 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 21:05:54,048 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 21:05:55,123 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:05:55] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 21:05:55,223 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:05:55] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:06:00,690 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:06:00] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-09-17 21:06:00,713 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:06:00] "GET /login HTTP/1.1" 200 -
+2025-09-17 21:06:16,530 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:06:16] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-09-17 21:06:16,554 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:06:16] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:06:18,581 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:06:18] "GET /admin/users HTTP/1.1" 200 -
+2025-09-17 21:06:46,515 - __main__ - INFO - Admin johndoe granted premium access for user shubham (ID: 1)
+2025-09-17 21:06:46,517 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:06:46] "POST /admin/toggle-premium/1 HTTP/1.1" 200 -
+2025-09-17 21:06:46,546 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:06:46] "GET /admin/users HTTP/1.1" 200 -
+2025-09-17 21:10:35,113 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 21:10:35,114 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 21:10:35,139 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 21:10:50,755 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 21:10:50,759 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 21:10:51,191 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:10:51] "GET /admin/users HTTP/1.1" 200 -
+2025-09-17 21:11:07,593 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:07] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 21:11:07,653 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:07] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:11:20,413 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:20] "[33mGET /dashboard/admin/ HTTP/1.1[0m" 404 -
+2025-09-17 21:11:31,084 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:31] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-09-17 21:11:31,105 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:31] "GET /admin/users HTTP/1.1" 200 -
+2025-09-17 21:11:39,242 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:39] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 21:11:39,258 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:39] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:11:46,619 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:46] "[33mGET /dashboard/admin/user HTTP/1.1[0m" 404 -
+2025-09-17 21:11:50,292 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:11:50] "[33mGET /dashboard/admin/users/ HTTP/1.1[0m" 404 -
+2025-09-17 21:12:05,103 - utils.data_utils - INFO - Scraped 24 headlines for AAPL from MarketWatch
+2025-09-17 21:12:07,419 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:12:07] "GET /api/sentiment-wordcloud/AAPL HTTP/1.1" 200 -
+2025-09-17 21:12:23,071 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-17 21:12:23,072 - main - INFO - Loading existing model for AAPL
+2025-09-17 21:12:24,157 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:12:24,176 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-17 21:12:26,044 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-17 21:12:28,100 - utils.data_utils - INFO - Scraped 24 headlines for AAPL from MarketWatch
+2025-09-17 21:12:44,496 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:12:44] "GET /api/forecast/AAPL/30 HTTP/1.1" 200 -
+2025-09-17 21:13:21,546 - main - INFO - Making prediction for ORCL using lstm model
+2025-09-17 21:13:21,547 - main - INFO - No existing model found for ORCL, training new model
+2025-09-17 21:13:21,547 - main - INFO - Starting training for ORCL with lstm model
+2025-09-17 21:13:22,650 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for ORCL
+2025-09-17 21:13:24,679 - utils.data_utils - INFO - Scraped 17 headlines for ORCL from MarketWatch
+2025-09-17 21:13:24,716 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-17 21:13:35,820 - werkzeug - INFO -  * Detected change in 'C:\\Users\\spect\\AppData\\Roaming\\Python\\Python313\\site-packages\\tensorflow\\python\\ops\\custom_gradient.py', reloading
+2025-09-17 21:13:39,344 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 21:14:27,822 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 21:14:27,833 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 21:14:28,591 - main - INFO - Making prediction for ORCL using lstm model
+2025-09-17 21:14:28,613 - main - INFO - No existing model found for ORCL, training new model
+2025-09-17 21:14:28,645 - main - INFO - Starting training for ORCL with lstm model
+2025-09-17 21:14:28,660 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:14:28] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:14:30,127 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for ORCL
+2025-09-17 21:14:32,454 - utils.data_utils - INFO - Scraped 17 headlines for ORCL from MarketWatch
+2025-09-17 21:14:32,500 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-17 21:14:48,464 - main - INFO - Making prediction for ORCL using lstm model
+2025-09-17 21:14:48,476 - main - INFO - No existing model found for ORCL, training new model
+2025-09-17 21:14:48,477 - main - INFO - Starting training for ORCL with lstm model
+2025-09-17 21:14:49,180 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for ORCL
+2025-09-17 21:14:52,831 - utils.data_utils - INFO - Scraped 17 headlines for ORCL from MarketWatch
+2025-09-17 21:14:52,895 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-17 21:18:51,349 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.0001272952649742365
+2025-09-17 21:18:53,486 - main - INFO - Model evaluation - RMSE: 11.08, R2: 0.9215
+2025-09-17 21:18:53,487 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-17 21:18:53,576 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\ORCL_lstm_single
+2025-09-17 21:18:53,577 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\ORCL_lstm_single
+2025-09-17 21:18:53,641 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for ORCL
+2025-09-17 21:18:55,314 - utils.data_utils - INFO - Scraped 17 headlines for ORCL from MarketWatch
+2025-09-17 21:19:00,230 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:19:00] "GET /api/forecast/ORCL/30 HTTP/1.1" 200 -
+2025-09-17 21:19:01,753 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00011895842908415943
+2025-09-17 21:19:02,089 - main - INFO - Model evaluation - RMSE: 7.17, R2: 0.9310
+2025-09-17 21:19:02,089 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-17 21:19:02,124 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\ORCL_lstm_single
+2025-09-17 21:19:02,125 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\ORCL_lstm_single
+2025-09-17 21:19:02,166 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for ORCL
+2025-09-17 21:19:03,519 - utils.data_utils - INFO - Scraped 17 headlines for ORCL from MarketWatch
+2025-09-17 21:19:08,109 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:19:08] "GET /api/forecast/ORCL/30 HTTP/1.1" 200 -
+2025-09-17 21:26:44,821 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:26:44] "[31m[1mGET /api/forecast/NASDAQ:GOOG/1 HTTP/1.1[0m" 400 -
+2025-09-17 21:26:50,460 - main - INFO - Making prediction for NASDAQ using lstm model
+2025-09-17 21:26:50,461 - main - INFO - No existing model found for NASDAQ, training new model
+2025-09-17 21:26:50,461 - main - INFO - Starting training for NASDAQ with lstm model
+2025-09-17 21:26:50,990 - yfinance - ERROR - $NASDAQ: possibly delisted; no price data found  (1d 2018-01-01 -> 2025-09-17)
+2025-09-17 21:26:50,991 - utils.data_utils - ERROR - Error fetching Yahoo Finance data for NASDAQ: No data found for ticker NASDAQ
+2025-09-17 21:26:50,992 - main - ERROR - Error training model for NASDAQ: No data found for ticker NASDAQ
+2025-09-17 21:26:50,995 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:26:50] "[31m[1mGET /api/forecast/NASDAQ/1 HTTP/1.1[0m" 400 -
+2025-09-17 21:27:01,428 - main - INFO - Making prediction for GOOG using lstm model
+2025-09-17 21:27:01,429 - main - INFO - No existing model found for GOOG, training new model
+2025-09-17 21:27:01,430 - main - INFO - Starting training for GOOG with lstm model
+2025-09-17 21:27:02,240 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for GOOG
+2025-09-17 21:27:04,013 - utils.data_utils - INFO - Scraped 25 headlines for GOOG from MarketWatch
+2025-09-17 21:27:04,031 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-17 21:28:02,153 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.0002738524053711444
+2025-09-17 21:28:02,757 - main - INFO - Model evaluation - RMSE: 8.21, R2: 0.7726
+2025-09-17 21:28:02,758 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-17 21:28:02,779 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\GOOG_lstm_single
+2025-09-17 21:28:02,779 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\GOOG_lstm_single
+2025-09-17 21:28:02,809 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for GOOG
+2025-09-17 21:28:03,443 - utils.data_utils - INFO - Scraped 25 headlines for GOOG from MarketWatch
+2025-09-17 21:28:03,594 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:28:03] "GET /api/forecast/GOOG/1 HTTP/1.1" 200 -
+2025-09-17 21:32:30,374 - main - INFO - Making prediction for AAPL using bidirectional_lstm model
+2025-09-17 21:32:30,374 - main - INFO - Loading existing model for AAPL
+2025-09-17 21:32:30,744 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:32:30,797 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_bidirectional_lstm_single
+2025-09-17 21:32:31,434 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-17 21:32:32,950 - utils.data_utils - INFO - Scraped 24 headlines for AAPL from MarketWatch
+2025-09-17 21:32:35,479 - main - INFO - Making prediction for MSFT using bidirectional_lstm model
+2025-09-17 21:32:35,480 - main - INFO - No existing model found for MSFT, training new model
+2025-09-17 21:32:35,480 - main - INFO - Starting training for MSFT with bidirectional_lstm model
+2025-09-17 21:32:35,883 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-17 21:32:37,494 - utils.data_utils - INFO - Scraped 20 headlines for MSFT from MarketWatch
+2025-09-17 21:32:37,510 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (375, 60, 1)
+2025-09-17 21:34:43,405 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00010742934682639316
+2025-09-17 21:34:44,561 - main - INFO - Model evaluation - RMSE: 14.22, R2: 0.8651
+2025-09-17 21:34:44,563 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-17 21:34:44,595 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_bidirectional_lstm_single
+2025-09-17 21:34:44,595 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_bidirectional_lstm_single
+2025-09-17 21:34:44,622 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-17 21:34:45,855 - utils.data_utils - INFO - Scraped 20 headlines for MSFT from MarketWatch
+2025-09-17 21:34:46,259 - main - INFO - Making prediction for KO using bidirectional_lstm model
+2025-09-17 21:34:46,260 - main - INFO - No existing model found for KO, training new model
+2025-09-17 21:34:46,260 - main - INFO - Starting training for KO with bidirectional_lstm model
+2025-09-17 21:34:46,579 - utils.data_utils - INFO - Successfully fetched 1936 rows of data for KO
+2025-09-17 21:34:47,632 - utils.data_utils - INFO - Scraped 15 headlines for KO from MarketWatch
+2025-09-17 21:34:47,637 - main - INFO - Training data shape: (1350, 60, 1), Validation: (150, 60, 1), Test: (376, 60, 1)
+2025-09-17 21:36:37,448 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.00013584340922534466
+2025-09-17 21:36:38,563 - main - INFO - Model evaluation - RMSE: 1.46, R2: 0.8965
+2025-09-17 21:36:38,564 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-17 21:36:38,595 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\KO_bidirectional_lstm_single
+2025-09-17 21:36:38,595 - main - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\KO_bidirectional_lstm_single
+2025-09-17 21:36:38,617 - utils.data_utils - INFO - Successfully fetched 1936 rows of data for KO
+2025-09-17 21:36:39,319 - utils.data_utils - INFO - Scraped 15 headlines for KO from MarketWatch
+2025-09-17 21:36:39,834 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:36:39] "POST /api/compare HTTP/1.1" 200 -
+2025-09-17 21:38:56,693 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:38:56] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-09-17 21:38:56,720 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:38:56] "GET /login HTTP/1.1" 200 -
+2025-09-17 21:46:10,825 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 21:46:10,826 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 21:46:10,841 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 21:46:17,475 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 21:46:17,477 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 21:46:24,977 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:46:24] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 21:46:24,995 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:46:24] "GET /login HTTP/1.1" 200 -
+2025-09-17 21:46:45,384 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:46:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-09-17 21:46:45,426 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:46:45] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:47:17,878 - main - INFO - Making prediction for MSFT using lstm model
+2025-09-17 21:47:17,879 - main - INFO - Loading existing model for MSFT
+2025-09-17 21:47:18,330 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:47:18,354 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-17 21:47:25,929 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-17 21:47:27,339 - utils.data_utils - INFO - Scraped 20 headlines for MSFT from MarketWatch
+2025-09-17 21:47:29,810 - main - INFO - Making prediction for GOOG using lstm model
+2025-09-17 21:47:29,810 - main - INFO - Loading existing model for GOOG
+2025-09-17 21:47:29,981 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:47:29,990 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\GOOG_lstm_single
+2025-09-17 21:47:30,790 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for GOOG
+2025-09-17 21:47:32,100 - utils.data_utils - INFO - Scraped 25 headlines for GOOG from MarketWatch
+2025-09-17 21:47:34,178 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:47:34] "POST /api/compare HTTP/1.1" 200 -
+2025-09-17 21:53:24,578 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 21:53:24,579 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 21:53:24,595 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 21:53:31,807 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 21:53:31,809 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 21:53:52,971 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:53:52] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 21:53:52,998 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:53:52] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:54:01,004 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-17 21:54:01,006 - main - INFO - Loading existing model for AAPL
+2025-09-17 21:54:01,464 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:54:01,479 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-17 21:54:03,089 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-17 21:54:04,529 - utils.data_utils - INFO - Scraped 24 headlines for AAPL from MarketWatch
+2025-09-17 21:54:06,277 - main - INFO - Making prediction for MSFT using lstm model
+2025-09-17 21:54:06,277 - main - INFO - Loading existing model for MSFT
+2025-09-17 21:54:06,460 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:54:06,471 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-17 21:54:06,842 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-17 21:54:08,541 - utils.data_utils - INFO - Scraped 20 headlines for MSFT from MarketWatch
+2025-09-17 21:54:11,369 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:54:11] "POST /api/compare HTTP/1.1" 200 -
+2025-09-17 21:54:24,283 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:54:24] "GET /api/test-heatmap HTTP/1.1" 200 -
+2025-09-17 21:55:14,446 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:55:14] "GET /api/test-heatmap HTTP/1.1" 200 -
+2025-09-17 21:58:06,175 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 21:58:06,175 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 21:58:06,190 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 21:58:12,661 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 21:58:12,663 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 21:58:20,255 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:58:20] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 21:58:20,285 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:58:20] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 21:58:23,108 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-17 21:58:23,109 - main - INFO - Loading existing model for AAPL
+2025-09-17 21:58:23,298 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:58:23,307 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-17 21:58:25,115 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-17 21:58:27,903 - utils.data_utils - INFO - Scraped 24 headlines for AAPL from MarketWatch
+2025-09-17 21:58:29,326 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-17 21:58:29,327 - main - INFO - Loading existing model for AAPL
+2025-09-17 21:58:29,543 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:58:29,554 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-17 21:58:29,662 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-17 21:58:31,047 - utils.data_utils - INFO - Scraped 24 headlines for AAPL from MarketWatch
+2025-09-17 21:58:32,395 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:58:32] "POST /api/predict HTTP/1.1" 200 -
+2025-09-17 21:58:32,662 - main - INFO - Making prediction for MSFT using lstm model
+2025-09-17 21:58:32,663 - main - INFO - Loading existing model for MSFT
+2025-09-17 21:58:32,897 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 21:58:32,919 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-17 21:58:33,354 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-17 21:58:34,666 - utils.data_utils - INFO - Scraped 20 headlines for MSFT from MarketWatch
+2025-09-17 21:58:37,259 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:58:37] "POST /api/compare HTTP/1.1" 200 -
+2025-09-17 21:58:45,106 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 21:58:45] "GET /api/test-heatmap HTTP/1.1" 200 -
+2025-09-17 22:05:11,961 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.227.89.217:5000
+2025-09-17 22:05:11,961 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 22:05:11,973 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-17 22:05:19,103 - werkzeug - WARNING -  * Debugger is active!
+2025-09-17 22:05:19,106 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-17 22:05:19,228 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 22:05:19] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-17 22:05:19,247 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 22:05:19] "GET /dashboard HTTP/1.1" 200 -
+2025-09-17 22:05:24,768 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-17 22:05:24,768 - main - INFO - Loading existing model for AAPL
+2025-09-17 22:05:24,961 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 22:05:24,972 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-17 22:05:26,072 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for AAPL
+2025-09-17 22:05:26,933 - utils.data_utils - INFO - Scraped 24 headlines for AAPL from MarketWatch
+2025-09-17 22:05:27,896 - main - INFO - Making prediction for MSFT using lstm model
+2025-09-17 22:05:27,896 - main - INFO - Loading existing model for MSFT
+2025-09-17 22:05:27,999 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-17 22:05:28,003 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\MSFT_lstm_single
+2025-09-17 22:05:28,548 - utils.data_utils - INFO - Successfully fetched 1935 rows of data for MSFT
+2025-09-17 22:05:29,613 - utils.data_utils - INFO - Scraped 20 headlines for MSFT from MarketWatch
+2025-09-17 22:05:30,914 - werkzeug - INFO - 127.0.0.1 - - [17/Sep/2025 22:05:30] "POST /api/compare HTTP/1.1" 200 -
+2025-09-24 00:35:33,048 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.114.125.217:5000
+2025-09-24 00:35:33,051 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 00:35:33,087 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-24 00:35:42,530 - werkzeug - WARNING -  * Debugger is active!
+2025-09-24 00:35:42,535 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-24 00:36:10,304 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:36:10] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-24 00:36:10,575 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:36:10] "GET /login HTTP/1.1" 200 -
+2025-09-24 00:36:14,649 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:36:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-24 00:37:20,713 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:37:20] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-24 00:37:20,727 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:37:20] "GET /login HTTP/1.1" 200 -
+2025-09-24 00:37:59,533 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:37:59] "POST /login HTTP/1.1" 200 -
+2025-09-24 00:38:15,648 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:38:15] "POST /login HTTP/1.1" 200 -
+2025-09-24 00:40:30,203 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:40:30] "GET /register HTTP/1.1" 200 -
+2025-09-24 00:40:51,919 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:40:51] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-24 00:40:52,145 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:40:52] "GET /login HTTP/1.1" 200 -
+2025-09-24 00:40:54,191 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:40:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-24 00:40:54,199 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:40:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-24 00:41:20,190 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:41:20] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-09-24 00:41:20,302 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:41:20] "GET /login HTTP/1.1" 200 -
+2025-09-24 00:41:51,392 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:41:51] "GET /register HTTP/1.1" 200 -
+2025-09-24 00:42:49,202 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:42:49] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-09-24 00:42:49,300 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:42:49] "GET /dashboard HTTP/1.1" 200 -
+2025-09-24 00:43:05,939 - main - INFO - Making prediction for AAPL using lstm model
+2025-09-24 00:43:05,947 - main - INFO - Loading existing model for AAPL
+2025-09-24 00:43:09,394 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-24 00:43:09,797 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-24 00:43:21,531 - utils.data_utils - INFO - Successfully fetched 1942 rows of data for AAPL
+2025-09-24 00:43:23,324 - utils.data_utils - INFO - Scraped 36 headlines for AAPL from MarketWatch
+2025-09-24 00:43:30,440 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:43:30] "POST /api/predict HTTP/1.1" 200 -

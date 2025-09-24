@@ -2,24 +2,19 @@
   "version": 2,
   "builds": [
     {
-      "src": "app.py",
+      "src": "api/index.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "app.py"
+      "dest": "api/index.py"
     }
   ],
   "env": {
     "FLASK_ENV": "production",
-    "FLASK_DEBUG": "false"
-  },
-  "functions": {
-    "app.py": {
-      "maxDuration": 60
-    }
-  },
-  "outputDirectory": "dist"
+    "SECRET_KEY": "your-secret-key-change-in-production",
+    "DATABASE_URL": "sqlite:///stock_app.db"
+  }
 }

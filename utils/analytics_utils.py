@@ -180,7 +180,6 @@ class ComparisonAnalyzer:
         comparison_results = {
             'tickers': list(ticker_data.keys()),
             'summary_metrics': {},
-            'correlation_matrix': None,
             'price_comparison': {},
             'volatility_comparison': {},
             'returns_comparison': {}
@@ -210,45 +209,9 @@ class ComparisonAnalyzer:
         
         comparison_results['summary_metrics'] = metrics_data
         
-        # Create correlation matrix
-        if len(price_data) > 1:
-            price_df = pd.DataFrame(price_data).fillna(method='ffill').dropna()
-            if not price_df.empty:
-                correlation_matrix = price_df.corr()
-                comparison_results['correlation_matrix'] = correlation_matrix.to_dict()
         
         return comparison_results
     
-    def create_correlation_heatmap(self, correlation_matrix: Dict) -> go.Figure:
-        """Create correlation heatmap visualization"""
-        if not correlation_matrix:
-            return go.Figure()
-        
-        # Convert dict to DataFrame
-        corr_df = pd.DataFrame(correlation_matrix)
-        
-        # Create heatmap
-        fig = go.Figure(data=go.Heatmap(
-            z=corr_df.values,
-            x=corr_df.columns,
-            y=corr_df.index,
-            colorscale='RdBu',
-            zmid=0,
-            text=np.round(corr_df.values, 2),
-            texttemplate="%{text}",
-            textfont={"size": 12},
-            hovertemplate='<b>%{x} vs %{y}</b><br>Correlation: %{z:.3f}<extra></extra>'
-        ))
-        
-        fig.update_layout(
-            title='Stock Price Correlation Heatmap',
-            xaxis_title='Stocks',
-            yaxis_title='Stocks',
-            height=500,
-            width=500
-        )
-        
-        return fig
     
     def create_combined_prediction_chart(self, predictions_data: Dict[str, Dict]) -> go.Figure:
         """Create combined chart with multiple ticker predictions"""

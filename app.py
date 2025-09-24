@@ -237,6 +237,173 @@ def logout():
     flash('You have been logged out successfully', 'success')
     return redirect(url_for('login'))
 
+@app.route('/forgot-password', methods=['GET', 'POST'])
+def forgot_password():
+    """Forgot password functionality"""
+    if 'user_id' in session:
+        return redirect(url_for('dashboard'))
+    
+    if request.method == 'POST':
+        email = request.form.get('email', '').strip().lower()
+        
+        if not email:
+            flash('Please enter your email address', 'error')
+            return render_template('forgot_password.html')
+        
+        # Basic email validation
+        import re
+        email_regex = r'^[^\s@]+@[^\s@]+\.[^\s@]+$'
+        if not re.match(email_regex, email):
+            flash('Please enter a valid email address', 'error')
+            return render_template('forgot_password.html')
+        
+        # Check if user exists
+        user = User.query.filter_by(email=email).first()
+        
+        if user:
+            # In a real application, you would:
+            # 1. Generate a secure token
+            # 2. Store it in the database with expiration time
+            # 3. Send an email with the reset link
+            # 4. Handle the reset process
+            
+            # For demo purposes, we'll just show a success message
+            logger.info(f"Password reset requested for user: {user.username} ({email})")
+            flash(f'If an account with email {email} exists, a password reset link has been sent. Please check your email.', 'info')
+            
+            # In demo mode, show additional info
+            flash('Demo Mode: In production, this would send a real email with reset instructions.', 'info')
+            
+        else:
+            # Security: Don't reveal if email exists or not
+            flash(f'If an account with email {email} exists, a password reset link has been sent. Please check your email.', 'info')
+            logger.warning(f"Password reset attempted for non-existent email: {email}")
+        
+        # Redirect back to login after showing message
+        return render_template('forgot_password.html')
+    
+    return render_template('forgot_password.html')
+
+# Admin Routes
+@app.route('/admin')
+@login_required
+def admin_panel():
+    """Admin panel landing page"""
+    current_user = get_current_user()
+    if not current_user:
+        flash('Access denied', 'error')
+        return redirect(url_for('login'))
+    
+    # Optional: Add admin privilege check
+    # if not current_user.is_admin:  # Add is_admin field to User model if needed
+    #     flash('Admin privileges required', 'error')
+    #     return redirect(url_for('dashboard'))
+    
+    return redirect(url_for('admin_users'))
+
+@app.route('/admin/users')
+@login_required
+def admin_users():
+    """Admin panel to view all users and their credentials"""
+    current_user = get_current_user()
+    if not current_user:
+        flash('Access denied', 'error')
+        return redirect(url_for('login'))
+    
+    # Optional: Add admin privilege check
+    # if not current_user.is_admin:
+    #     flash('Admin privileges required', 'error')
+    #     return redirect(url_for('dashboard'))
+    
+    # Get all users from database
+    users = User.query.order_by(User.created_at.desc()).all()
+    
+    # Calculate statistics
+    total_users = len(users)
+    premium_users = sum(1 for user in users if user.is_premium)
+    
+    # Recent users (last 7 days)
+    from datetime import timedelta
+    recent_cutoff = datetime.utcnow() - timedelta(days=7)
+    recent_users = sum(1 for user in users if user.created_at >= recent_cutoff)
+    
+    # Active sessions (simplified - just count of users for demo)
+    active_sessions = 1  # Current user is active
+    
+    return render_template('admin_users.html', 
+                         users=users,
+                         current_user_id=current_user.id,
+                         total_users=total_users,
+                         premium_users=premium_users,
+                         recent_users=recent_users,
+                         active_sessions=active_sessions)
+
+@app.route('/admin/delete-user/<int:user_id>', methods=['POST'])
+@login_required
+def admin_delete_user(user_id):
+    """Delete a user account"""
+    current_user = get_current_user()
+    if not current_user:
+        return jsonify({'success': False, 'error': 'Access denied'}), 403
+    
+    # Prevent self-deletion
+    if user_id == current_user.id:
+        return jsonify({'success': False, 'error': 'Cannot delete your own account'}), 400
+    
+    try:
+        user_to_delete = User.query.get(user_id)
+        if not user_to_delete:
+            return jsonify({'success': False, 'error': 'User not found'}), 404
+        
+        username = user_to_delete.username
+        
+        # Delete related records first
+        Portfolio.query.filter_by(user_id=user_id).delete()
+        PriceAlert.query.filter_by(user_id=user_id).delete()
+        
+        # Delete the user
+        db.session.delete(user_to_delete)
+        db.session.commit()
+        
+        logger.info(f"Admin {current_user.username} deleted user {username} (ID: {user_id})")
+        return jsonify({'success': True, 'message': f'User {username} deleted successfully'})
+        
+    except Exception as e:
+        db.session.rollback()
+        logger.error(f"Error deleting user {user_id}: {str(e)}")
+        return jsonify({'success': False, 'error': str(e)}), 500
+
+@app.route('/admin/toggle-premium/<int:user_id>', methods=['POST'])
+@login_required
+def admin_toggle_premium(user_id):
+    """Toggle user's premium status"""
+    current_user = get_current_user()
+    if not current_user:
+        return jsonify({'success': False, 'error': 'Access denied'}), 403
+    
+    try:
+        user = User.query.get(user_id)
+        if not user:
+            return jsonify({'success': False, 'error': 'User not found'}), 404
+        
+        # Toggle premium status
+        user.is_premium = not user.is_premium
+        db.session.commit()
+        
+        status = 'granted' if user.is_premium else 'revoked'
+        logger.info(f"Admin {current_user.username} {status} premium access for user {user.username} (ID: {user_id})")
+        
+        return jsonify({
+            'success': True, 
+            'message': f'Premium access {status} for {user.username}',
+            'is_premium': user.is_premium
+        })
+        
+    except Exception as e:
+        db.session.rollback()
+        logger.error(f"Error toggling premium for user {user_id}: {str(e)}")
+        return jsonify({'success': False, 'error': str(e)}), 500
+
 # Main Application Routes  
 @app.route('/')
 def index():
@@ -671,12 +838,6 @@ def compare_stocks():
             )
         }
         
-        # Add correlation heatmap if we have multiple tickers
-        if comparison_results['correlation_matrix']:
-            charts['correlation_heatmap'] = json.dumps(
-                comparison_analyzer.create_correlation_heatmap(comparison_results['correlation_matrix']),
-                cls=plotly.utils.PlotlyJSONEncoder
-            )
         
         # Add performance comparison table
         if metrics_list:
@@ -701,6 +862,7 @@ def compare_stocks():
             'error': 'Comparison failed',
             'details': str(e) if app.debug else None
         }), 500
+
 
 @app.route('/api/export/<ticker>/<format>')
 @limiter.limit("10 per hour")
