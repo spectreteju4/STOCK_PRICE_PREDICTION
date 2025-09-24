@@ -1083,3 +1083,39 @@
 2025-09-24 00:43:21,531 - utils.data_utils - INFO - Successfully fetched 1942 rows of data for AAPL
 2025-09-24 00:43:23,324 - utils.data_utils - INFO - Scraped 36 headlines for AAPL from MarketWatch
 2025-09-24 00:43:30,440 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 00:43:30] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 19:08:19,746 - __main__ - INFO - Training LSTM model for AAPL...
+2025-09-24 19:08:19,748 - __main__ - INFO - Starting training for AAPL with lstm model
+2025-09-24 19:08:24,166 - utils.data_utils - INFO - Successfully fetched 1942 rows of data for AAPL
+2025-09-24 19:08:25,208 - utils.data_utils - INFO - Scraped 35 headlines for AAPL from MarketWatch
+2025-09-24 19:08:25,215 - __main__ - INFO - Training data shape: (1354, 60, 1), Validation: (151, 60, 1), Test: (377, 60, 1)
+2025-09-24 19:09:22,393 - utils.ml_utils - INFO - Model training completed. Best val_loss: 0.000391328358091414
+2025-09-24 19:09:23,178 - __main__ - INFO - Model evaluation - RMSE: 13.74, R2: 0.5817
+2025-09-24 19:09:23,179 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-24 19:09:24,944 - utils.ml_utils - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-24 19:09:24,944 - __main__ - INFO - Model saved to C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-24 19:09:24,945 - __main__ - INFO - Training completed successfully
+2025-09-24 19:09:24,945 - __main__ - INFO - Making prediction for AAPL using lstm model
+2025-09-24 19:09:24,946 - __main__ - INFO - Loading existing model for AAPL
+2025-09-24 19:09:25,801 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-24 19:09:25,833 - utils.ml_utils - INFO - Model loaded from C:\Users\spect\OneDrive\Desktop\STOCK_PRICE_PREDICTION\models\saved_models\AAPL_lstm_single
+2025-09-24 19:09:25,869 - utils.data_utils - INFO - Successfully fetched 1942 rows of data for AAPL
+2025-09-24 19:09:28,634 - utils.data_utils - INFO - Scraped 35 headlines for AAPL from MarketWatch
+2025-09-24 19:09:29,279 - __main__ - INFO - Current price: $254.43
+2025-09-24 19:09:29,279 - __main__ - INFO - Future predictions: [236.36852485917916, 237.37330818260307, 238.25178877625876, 238.94237223287564, 239.43302487071196]
+2025-09-24 19:14:08,065 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.114.125.217:5000
+2025-09-24 19:14:08,067 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 19:14:08,081 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-24 19:14:14,833 - werkzeug - WARNING -  * Debugger is active!
+2025-09-24 19:14:14,840 - werkzeug - INFO -  * Debugger PIN: 366-486-906
+2025-09-24 19:14:19,517 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:14:19] "[32mGET / HTTP/1.1[0m" 302 -
+2025-09-24 19:14:19,568 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:14:19] "GET /login HTTP/1.1" 200 -
+2025-09-24 19:14:20,232 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:14:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-24 19:14:56,819 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:14:56] "POST /login HTTP/1.1" 200 -
+2025-09-24 19:15:12,711 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:15:12] "POST /login HTTP/1.1" 200 -
+2025-09-24 19:15:16,408 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:15:16] "GET /forgot-password HTTP/1.1" 200 -
+2025-09-24 19:15:22,524 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:15:22] "GET /register HTTP/1.1" 200 -
+2025-09-24 19:16:07,089 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:16:07] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-09-24 19:16:07,284 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 19:16:07] "GET /dashboard HTTP/1.1" 200 -
