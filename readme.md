@@ -226,7 +226,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Your Name** - *Initial work* - [@yourusername](https://github.com/yourusername)
+- **Your Name** - *Initial work* - [@tejasops(https://github.com/tejasops)
 
 ## 🙏 Acknowledgments
 
@@ -239,7 +239,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you have any questions or need help with setup:
 
-- 📧 Email: your.email@example.com
+- 📧 Email: tejasallada1779@gmail.com
 - 💬 Issues: [GitHub Issues](https://github.com/yourusername/stock-price-prediction/issues)
 - 📖 Documentation: [Wiki](https://github.com/yourusername/stock-price-prediction/wiki)
 
